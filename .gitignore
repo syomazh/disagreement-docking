@@ -12,6 +12,10 @@ __pycache__/
 # Large PDFs dropped in the repo root
 *.pdf
 
+# Final submission bundle -- kept local, never pushed
+writeup/
+code.zip
+
 # Local imports, upload bundles, and optional private configuration
 farmshare_results.tar.gz
 .private/
