@@ -1,0 +1,44 @@
+target,compound_id,ok,error,seconds,dg_gbsa,e_complex_kj,e_ligand_kj,e_pocket_kj,relax_kj,min_rmsd_ang,n_ligand_atoms
+aa2ar,C17837111,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C32575643,False,"UnassignedTorsionError: ProperTorsionHandler was not able to find parameters for the following valence terms:
+
+- Topology indices (0, 13, 14, 15): names and elements ( S), ( N), ( N), ( C), 
+",1.95,,,,,,,
+ampc,C67071872,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C68239323,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C68723684,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C17078663,False,"UnassignedTorsionError: ProperTorsionHandler was not able to find parameters for the following valence terms:
+
+- Topology indices (1, 2, 14, 15): names and elements ( C), ( N), ( N), ( S), 
+",0.55,,,,,,,
+ampc,C67050634,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C07942386,False,"UnassignedTorsionError: ProperTorsionHandler was not able to find parameters for the following valence terms:
+
+- Topology indices (0, 13, 14, 15): names and elements ( S), ( N), ( N), ( C), 
+",0.5,,,,,,,
+ampc,C25445279,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C55663712,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C22972755,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C62314187,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C68427313,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C62666114,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C31849686,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C68122689,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C67119097,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C20816492,False,"UnassignedTorsionError: ProperTorsionHandler was not able to find parameters for the following valence terms:
+
+- Topology indices (6, 7, 14, 15): names and elements ( C), ( N), ( N), ( S), 
+",0.51,,,,,,,
+ampc,C19933063,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C24631369,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C64025793,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C41594591,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C05649476,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C31849600,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C36589707,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C66254636,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C40258948,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C37859188,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C03869855,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C29855410,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,
+ampc,C49741493,False,ValueError: RDKit could not parse the docked pose,0.0,,,,,,,

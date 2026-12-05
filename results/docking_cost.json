@@ -1,0 +1,49 @@
+[
+  {
+    "target": "ampc",
+    "n_chunks": 32,
+    "wall_seconds": 11667.4,
+    "core_seconds": 92293.5,
+    "chunk_failures": 0,
+    "poses_kept": 1200,
+    "cost_source": "measured",
+    "note": "Measured by dock.py: sum of the 32 per-chunk wall times. The run was not interrupted (wall 3.24 h x 7.91 effective cores). The independent timestamp reconstruction gave 92310.0 core-s, a 0.018% difference, which validates the reconstruction method used for cdk2."
+  },
+  {
+    "target": "cdk2",
+    "n_chunks": 32,
+    "wall_seconds": null,
+    "core_seconds": 153933.3,
+    "chunk_failures": 0,
+    "poses_kept": null,
+    "reconstruction": {
+      "method": "chunk file creation-to-modification intervals",
+      "n_clean": 24,
+      "n_dropped_suspended": 8,
+      "n_substituted_with_mean": 8,
+      "dropped_elapsed_h": [
+        15.61,
+        15.72,
+        15.78,
+        16.19,
+        16.29,
+        16.36,
+        16.38,
+        16.44
+      ],
+      "mean_clean_chunk_h": 1.336
+    },
+    "note": "Timestamp reconstruction, NOT the value dock.py measured. dock.py recorded 579064.7 core-s, but 8 of the 32 chunks were in flight while the laptop slept and logged 15.6-16.4 h each against 0.8-1.9 h for the other 24, inflating the sum by ~118 core-h of wall-clock sleep in which no CPU work was done. This figure sums the 24 uninterrupted chunks and substitutes the mean of those for the 8 suspended ones. See scripts/reconstruct_cost.py and its leave-k-out validation against ampc. The raw measured value is kept in docking_cost_raw.json.",
+    "cost_source": "reconstructed"
+  },
+  {
+    "target": "aa2ar",
+    "n_chunks": 32,
+    "wall_seconds": 20910.2,
+    "core_seconds": 161467.3,
+    "chunk_failures": 0,
+    "poses_kept": 1249,
+    "cost_source": "measured",
+    "note": "Measured by dock.py: sum of the 32 per-chunk wall times. The run was not interrupted (wall 5.81 h x 7.72 effective cores). This supersedes the earlier provisional reconstruction of 139760.8 core-s, which was 13.4% low because it was computed from only 8 finished chunks with 24 substituted by their mean."
+  }
+]

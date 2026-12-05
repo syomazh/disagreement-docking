@@ -1,0 +1,16 @@
+target,rule,n,gbsa_succeeded,gbsa_failed,gbsa_missing
+aa2ar,random,100,100,0,0
+aa2ar,consensus,100,100,0,0
+aa2ar,consensus_scaffold,100,100,0,0
+aa2ar,disagreement,100,99,1,0
+aa2ar,disagreement_strict,100,99,1,0
+ampc,random,100,97,3,0
+ampc,consensus,100,86,14,0
+ampc,consensus_scaffold,100,84,16,0
+ampc,disagreement,100,94,6,0
+ampc,disagreement_strict,100,90,10,0
+cdk2,random,100,100,0,0
+cdk2,consensus,100,100,0,0
+cdk2,consensus_scaffold,100,100,0,0
+cdk2,disagreement,100,100,0,0
+cdk2,disagreement_strict,100,100,0,0

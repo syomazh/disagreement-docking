@@ -1,0 +1,78 @@
+[
+  {
+    "target": "ampc",
+    "n_chunks": 32,
+    "wall_seconds": null,
+    "core_seconds": 92310.0,
+    "chunk_failures": 0,
+    "poses_kept": 1200,
+    "note": "core_seconds reconstructed by summing the 32 per-chunk times from results/docking.log; the run was interrupted before dock.py wrote its cost file. Wall time unrecorded."
+  },
+  {
+    "target": "cdk2",
+    "n_chunks": 32,
+    "wall_seconds": null,
+    "core_seconds": 153933.3,
+    "chunk_failures": 0,
+    "poses_kept": null,
+    "reconstruction": {
+      "method": "chunk file creation-to-modification intervals",
+      "n_clean": 24,
+      "n_dropped_suspended": 8,
+      "n_substituted_with_mean": 8,
+      "dropped_elapsed_h": [
+        15.61,
+        15.72,
+        15.78,
+        16.19,
+        16.29,
+        16.36,
+        16.38,
+        16.44
+      ],
+      "mean_clean_chunk_h": 1.336
+    },
+    "note": "core_seconds reconstructed: the docking process predated the per-target cost recording in dock.py. Chunks that were in flight while the machine slept are excluded and replaced by the mean of the chunks that ran uninterrupted. See scripts/reconstruct_cost.py for the method and its leave-k-out validation against ampc."
+  },
+  {
+    "target": "aa2ar",
+    "n_chunks": 32,
+    "wall_seconds": null,
+    "core_seconds": 139760.8,
+    "chunk_failures": 0,
+    "poses_kept": null,
+    "reconstruction": {
+      "method": "chunk file creation-to-modification intervals",
+      "n_clean": 8,
+      "n_dropped_suspended": 0,
+      "n_substituted_with_mean": 24,
+      "dropped_elapsed_h": [],
+      "mean_clean_chunk_h": 1.213
+    },
+    "note": "core_seconds reconstructed: the docking process predated the per-target cost recording in dock.py. Chunks that were in flight while the machine slept are excluded and replaced by the mean of the chunks that ran uninterrupted. See scripts/reconstruct_cost.py for the method and its leave-k-out validation against ampc."
+  },
+  {
+    "target": "ampc",
+    "n_chunks": 32,
+    "wall_seconds": 11667.4,
+    "core_seconds": 92293.5,
+    "chunk_failures": 0,
+    "poses_kept": 1200
+  },
+  {
+    "target": "cdk2",
+    "n_chunks": 32,
+    "wall_seconds": 73060.7,
+    "core_seconds": 579064.7,
+    "chunk_failures": 0,
+    "poses_kept": 1248
+  },
+  {
+    "target": "aa2ar",
+    "n_chunks": 32,
+    "wall_seconds": 20910.2,
+    "core_seconds": 161467.3,
+    "chunk_failures": 0,
+    "poses_kept": 1249
+  }
+]

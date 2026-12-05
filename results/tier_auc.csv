@@ -1,0 +1,4 @@
+target,n_scored,n_actives,active_rate_subset,active_rate_library,auc_consensus,auc_disagreement,auc_gbsa,auc_gbsa_ligand_efficiency,auc_mw_control,rho_gbsa_vs_mw,all_rows_are_batch_members
+aa2ar,349,39,0.1117,0.0801,0.624,0.426,0.779,0.752,0.416,0.009,True
+ampc,327,23,0.0703,0.04,0.489,0.729,0.696,0.691,0.577,-0.007,True
+cdk2,342,41,0.1199,0.0801,0.629,0.363,0.717,0.714,0.415,0.104,True

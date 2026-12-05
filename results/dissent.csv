@@ -1,0 +1,16 @@
+target,scoring_function,most_optimistic_frac,most_pessimistic_frac
+aa2ar,vina,0.179,0.141
+aa2ar,vinardo,0.231,0.359
+aa2ar,ad4_scoring,0.099,0.071
+aa2ar,dkoes_scoring,0.218,0.17
+aa2ar,dkoes_fast,0.272,0.26
+ampc,vina,0.1,0.083
+ampc,vinardo,0.157,0.177
+ampc,ad4_scoring,0.007,0.01
+ampc,dkoes_scoring,0.297,0.32
+ampc,dkoes_fast,0.44,0.41
+cdk2,vina,0.215,0.202
+cdk2,vinardo,0.224,0.33
+cdk2,ad4_scoring,0.103,0.042
+cdk2,dkoes_scoring,0.196,0.144
+cdk2,dkoes_fast,0.263,0.282

@@ -1,0 +1,44 @@
+[
+  {
+    "target": "ampc",
+    "wall_seconds": 5.1,
+    "core_seconds": 37.0,
+    "failures": 0,
+    "n_compounds": 1200,
+    "coverage": {
+      "vina": 1200,
+      "vinardo": 1200,
+      "ad4_scoring": 1200,
+      "dkoes_scoring": 1200,
+      "dkoes_fast": 1200
+    }
+  },
+  {
+    "target": "cdk2",
+    "wall_seconds": 13.5,
+    "core_seconds": 99.1,
+    "failures": 0,
+    "n_compounds": 1248,
+    "coverage": {
+      "vina": 1248,
+      "vinardo": 1248,
+      "ad4_scoring": 1248,
+      "dkoes_scoring": 1248,
+      "dkoes_fast": 1248
+    }
+  },
+  {
+    "target": "aa2ar",
+    "wall_seconds": 4.7,
+    "core_seconds": 33.6,
+    "failures": 0,
+    "n_compounds": 1249,
+    "coverage": {
+      "vina": 1249,
+      "vinardo": 1249,
+      "ad4_scoring": 1249,
+      "dkoes_scoring": 1249,
+      "dkoes_fast": 1249
+    }
+  }
+]

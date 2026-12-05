@@ -1,0 +1,16 @@
+target,rule,n,actives,hit_rate,scaffolds,mean_mw,mean_nrot,mean_consensus,mean_disagreement
+ampc,consensus,100,6,0.06,90,377.7,4.58,0.9096,0.0804
+ampc,consensus_scaffold,100,5,0.05,92,377.5,4.55,0.9094,0.079
+ampc,disagreement,100,14,0.14,85,320.6,4.07,0.6181,0.2699
+ampc,disagreement_strict,100,8,0.08,93,356.3,4.51,0.7877,0.1761
+ampc,random,100,2,0.02,91,295.5,3.58,0.5099,0.15
+cdk2,consensus,100,20,0.2,98,468.3,5.83,0.917,0.0611
+cdk2,consensus_scaffold,100,20,0.2,98,468.3,5.83,0.917,0.0611
+cdk2,disagreement,100,5,0.05,100,432.9,5.66,0.6354,0.2775
+cdk2,disagreement_strict,100,10,0.1,99,446.4,5.91,0.7676,0.1984
+cdk2,random,100,10,0.1,99,400.9,4.84,0.5555,0.1479
+aa2ar,consensus,100,16,0.16,99,471.8,6.35,0.9083,0.0718
+aa2ar,consensus_scaffold,100,16,0.16,99,471.8,6.35,0.9083,0.0718
+aa2ar,disagreement,100,7,0.07,100,445.3,5.99,0.6281,0.2948
+aa2ar,disagreement_strict,100,11,0.11,99,460.5,6.39,0.7691,0.2021
+aa2ar,random,100,9,0.09,100,398.9,4.75,0.5095,0.1467

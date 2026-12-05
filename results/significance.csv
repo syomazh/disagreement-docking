@@ -1,0 +1,6 @@
+rule,actives,n,vs_random_odds_ratio,vs_random_p_one_sided
+consensus,42,300,2.163,0.003666700559377608
+consensus_scaffold,41,300,2.103,0.005175266583926142
+disagreement,26,300,1.261,0.2718791939034898
+disagreement_strict,29,300,1.422,0.15056212542312578
+disagreement_vs_consensus,26,300,0.583,0.05275461014343347

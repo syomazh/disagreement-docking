@@ -1,0 +1,106 @@
+﻿[ampc] docking
+  32 chunks, 0 already complete
+    chunk chunk_05.sdf done in 20.1 min
+    chunk chunk_03.sdf done in 22.7 min
+    chunk chunk_02.sdf done in 24.1 min
+    chunk chunk_00.sdf done in 25.4 min
+    chunk chunk_04.sdf done in 25.5 min
+    chunk chunk_06.sdf done in 26.4 min
+    chunk chunk_07.sdf done in 27.4 min
+    chunk chunk_01.sdf done in 27.4 min
+    chunk chunk_08.sdf done in 42.4 min
+    chunk chunk_11.sdf done in 51.9 min
+    chunk chunk_09.sdf done in 56.1 min
+    chunk chunk_12.sdf done in 57.0 min
+    chunk chunk_15.sdf done in 58.7 min
+    chunk chunk_13.sdf done in 60.1 min
+    chunk chunk_14.sdf done in 59.6 min
+    chunk chunk_10.sdf done in 63.4 min
+    chunk chunk_16.sdf done in 64.8 min
+    chunk chunk_20.sdf done in 50.3 min
+    chunk chunk_19.sdf done in 54.7 min
+    chunk chunk_21.sdf done in 51.2 min
+    chunk chunk_18.sdf done in 59.0 min
+    chunk chunk_17.sdf done in 62.5 min
+    chunk chunk_22.sdf done in 59.6 min
+    chunk chunk_23.sdf done in 59.7 min
+    chunk chunk_25.sdf done in 51.0 min
+    chunk chunk_24.sdf done in 63.6 min
+    chunk chunk_26.sdf done in 54.1 min
+    chunk chunk_31.sdf done in 46.0 min
+    chunk chunk_28.sdf done in 55.5 min
+    chunk chunk_27.sdf done in 55.8 min
+    chunk chunk_29.sdf done in 54.5 min
+    chunk chunk_30.sdf done in 48.0 min
+  wall 194.5 min, 25.64 core-h, 1200 poses
+[cdk2] docking
+  32 chunks, 0 already complete
+    chunk chunk_03.sdf done in 936.9 min
+    chunk chunk_07.sdf done in 943.2 min
+    chunk chunk_01.sdf done in 947.1 min
+    chunk chunk_04.sdf done in 971.4 min
+    chunk chunk_02.sdf done in 977.5 min
+    chunk chunk_00.sdf done in 981.5 min
+    chunk chunk_06.sdf done in 982.6 min
+    chunk chunk_05.sdf done in 986.4 min
+    chunk chunk_08.sdf done in 103.0 min
+    chunk chunk_10.sdf done in 93.0 min
+    chunk chunk_11.sdf done in 78.8 min
+    chunk chunk_12.sdf done in 77.9 min
+    chunk chunk_09.sdf done in 112.4 min
+    chunk chunk_15.sdf done in 72.6 min
+    chunk chunk_13.sdf done in 77.7 min
+    chunk chunk_14.sdf done in 94.4 min
+    chunk chunk_16.sdf done in 95.5 min
+    chunk chunk_17.sdf done in 101.5 min
+    chunk chunk_19.sdf done in 93.6 min
+    chunk chunk_20.sdf done in 95.8 min
+    chunk chunk_18.sdf done in 101.5 min
+    chunk chunk_22.sdf done in 103.4 min
+    chunk chunk_21.sdf done in 105.6 min
+    chunk chunk_23.sdf done in 91.4 min
+    chunk chunk_24.sdf done in 54.3 min
+    chunk chunk_25.sdf done in 51.1 min
+    chunk chunk_26.sdf done in 54.7 min
+    chunk chunk_27.sdf done in 53.8 min
+    chunk chunk_28.sdf done in 59.9 min
+    chunk chunk_30.sdf done in 48.7 min
+    chunk chunk_31.sdf done in 48.7 min
+    chunk chunk_29.sdf done in 55.1 min
+  wall 1217.7 min, 160.85 core-h, 1248 poses
+[aa2ar] docking
+  32 chunks, 0 already complete
+    chunk chunk_04.sdf done in 59.1 min
+    chunk chunk_05.sdf done in 66.8 min
+    chunk chunk_01.sdf done in 73.2 min
+    chunk chunk_06.sdf done in 73.3 min
+    chunk chunk_03.sdf done in 75.0 min
+    chunk chunk_07.sdf done in 76.5 min
+    chunk chunk_00.sdf done in 78.9 min
+    chunk chunk_02.sdf done in 79.4 min
+    chunk chunk_08.sdf done in 122.0 min
+    chunk chunk_09.sdf done in 122.2 min
+    chunk chunk_14.sdf done in 117.3 min
+    chunk chunk_10.sdf done in 123.7 min
+    chunk chunk_13.sdf done in 127.0 min
+    chunk chunk_12.sdf done in 128.9 min
+    chunk chunk_11.sdf done in 131.4 min
+    chunk chunk_15.sdf done in 125.4 min
+    chunk chunk_19.sdf done in 58.2 min
+    chunk chunk_16.sdf done in 75.5 min
+    chunk chunk_23.sdf done in 65.1 min
+    chunk chunk_17.sdf done in 82.8 min
+    chunk chunk_21.sdf done in 68.4 min
+    chunk chunk_18.sdf done in 81.6 min
+    chunk chunk_20.sdf done in 75.9 min
+    chunk chunk_22.sdf done in 87.8 min
+    chunk chunk_24.sdf done in 62.0 min
+    chunk chunk_27.sdf done in 60.3 min
+    chunk chunk_28.sdf done in 61.2 min
+    chunk chunk_26.sdf done in 67.2 min
+    chunk chunk_29.sdf done in 61.4 min
+    chunk chunk_25.sdf done in 83.9 min
+    chunk chunk_30.sdf done in 63.8 min
+    chunk chunk_31.sdf done in 56.0 min
+  wall 348.5 min, 44.85 core-h, 1249 poses
+wrote C:\Users\semyo\Documents\GitHub\disagreement-docking\results\docking_cost.json

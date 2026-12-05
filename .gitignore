@@ -1,0 +1,20 @@
+# Downloaded DUD-E payloads (regenerate with scripts/fetch_data.ps1)
+data/dude/*/*.gz
+data/dude/*/*.mol2
+data/dude/*/*.pdb
+data/dude/*/*.ism
+
+# Generated intermediates
+work/
+__pycache__/
+*.pyc
+
+# Large PDFs dropped in the repo root
+*.pdf
+
+# Local imports, upload bundles, and optional private configuration
+farmshare_results.tar.gz
+.private/
+.env
+.env.*
+*.key

@@ -1,0 +1,16 @@
+{
+  "batch_size": 100,
+  "scaffold_cap": 2,
+  "disagreement_prefilters": {
+    "disagreement": 0.5,
+    "disagreement_strict": 0.25
+  },
+  "scoring_functions": [
+    "vina",
+    "vinardo",
+    "ad4_scoring",
+    "dkoes_scoring",
+    "dkoes_fast"
+  ],
+  "seed": 20261201
+}

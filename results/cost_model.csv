@@ -1,0 +1,5 @@
+rule,actives,random_actives,cheap_tier_core_h_shared,random_own_docking_core_h,dock_core_s_per_compound,gbsa_core_s_per_pose,tier_cost_ratio_dock_over_gbsa,breakeven_expensive_core_min_per_compound,wins_at_any_cost,actual_expensive_core_min_per_compound,shortfall_factor
+consensus,42,21,113.295,9.154,110.28,7.111,15.5,19.0,False,0.1185,160.3
+consensus_scaffold,41,21,113.295,9.154,110.28,7.111,15.5,20.04,False,0.1185,169.1
+disagreement,26,21,113.295,9.154,110.28,7.111,15.5,85.65,False,0.1185,722.7
+disagreement_strict,29,21,113.295,9.154,110.28,7.111,15.5,52.84,False,0.1185,445.9

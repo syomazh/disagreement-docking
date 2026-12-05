@@ -1,0 +1,7 @@
+rule,actives_in_top_half,actives_scored,frac_in_top_half,p_one_sided
+consensus,31,42,0.738,0.001443623987142928
+consensus_scaffold,31,41,0.756,0.0007252455070556607
+disagreement,23,26,0.885,4.398822784423828e-05
+disagreement_strict,23,29,0.793,0.0011578500270843506
+random,17,21,0.81,0.0035986900329589844
+ALL_RULES_POOLED,125,159,0.786,9.88790534664872e-14
